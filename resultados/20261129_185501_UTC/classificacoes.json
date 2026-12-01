@@ -1,0 +1,69 @@
+{
+  "data_coleta": "2026-11-29",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N001",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Adaptação de profissionais experientes à IA",
+      "posicionamento": "neutro",
+      "justificativa": "O artigo traz informações equilibradas, destacando a alta taxa de uso de IA entre trabalhadores mais velhos e, simultaneamente, apontando barreiras de treinamento, sem promover nem criticar a adoção da IA.",
+      "evidencia": "Os resultados ajudam a questionar a ideia de que a familiaridade com inteligência artificial depende exclusivamente da geração à qual o profissional pertence."
+    },
+    {
+      "id": "N002",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial aplicada a previsões esportivas",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo destaca a IA como capaz de projetar resultados de partidas, usando linguagem positiva e sem apontar riscos, o que evidencia apoio ao uso da IA na sociedade.",
+      "evidencia": "A inteligência artificial projetou o confronto."
+    },
+    {
+      "id": "N003",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência artificial na operação de armazéns",
+      "posicionamento": "favoravel",
+      "justificativa": "A reportagem destaca benefícios como redução de custos, otimização de frota, manutenção preventiva e diminuição de acidentes, evidenciando apoio ao uso da IA na sociedade.",
+      "evidencia": "A inteligência artificial (IA) começa a mudar a gestão de armazéns e centros de distribuição ao permitir que empresas acompanhem o desempenho de equipamentos, reduzam desperdícios e identifiquem situações de risco."
+    },
+    {
+      "id": "N004",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência artificial no dia a dia",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo enfatiza múltiplos benefícios práticos da IA no cotidiano e incentiva seu uso, ainda que reconheça limitações, demonstrando apoio ao seu avanço na sociedade.",
+      "evidencia": "A inteligência artificial no dia a dia está presente em ferramentas que ajudam a organizar informações, escrever textos, traduzir idiomas, planejar atividades e automatizar determinadas tarefas."
+    },
+    {
+      "id": "N005",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Marco Legal da Inteligência Artificial (PL 2338) e suas implicações para empresas",
+      "posicionamento": "neutro",
+      "justificativa": "O artigo apresenta apenas a descrição das novas obrigações e impactos regulatórios, sem defender nem criticar a adoção da IA, mantendo um relato equilibrado.",
+      "evidencia": "O projeto ainda depende da conclusão da tramitação legislativa, mas já influencia a forma como empresas estão planejando a adoção de inteligência artificial."
+    }
+  ],
+  "classificacoes_rejeitadas": [],
+  "metricas": {
+    "total_classificavel": 5,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 3,
+      "contrario": 0,
+      "neutro": 2
+    },
+    "percentuais": {
+      "favoravel": 60.0,
+      "contrario": 0.0,
+      "neutro": 40.0
+    }
+  },
+  "sinteses": [
+    "N001: O texto apresenta dados que mostram tanto a adoção significativa de IA por profissionais acima de 45 anos quanto as dificuldades de acesso a capacitação, sem emitir juízo de valor favorável ou contrário ao avanço da inteligência artificial na sociedade, caracterizando‑se como relato neutro.",
+    "N002: O texto apresenta a inteligência artificial como ferramenta útil e eficaz para gerar previsões esportivas, sem críticas, indicando um posicionamento favorável à sua adoção na sociedade.",
+    "N003: O texto apresenta a IA como ferramenta que reduz custos, aumenta segurança e melhora a eficiência na operação de armazéns, indicando apoio ao avanço da tecnologia apesar de mencionar barreiras de adoção.",
+    "N004: O texto apresenta a IA como ferramenta útil no cotidiano, detalhando usos que facilitam tarefas pessoais, acadêmicas e profissionais, ao mesmo tempo que alerta para limitações e necessidade de verificação, indicando um posicionamento favorável ao avanço da IA na sociedade.",
+    "N005: O texto descreve de forma informativa o Marco Legal da IA, apresentando requisitos regulatórios e seus impactos sem adotar postura claramente favorável ou contrária à adoção da inteligência artificial na sociedade, caracterizando‑se como neutro."
+  ]
+}

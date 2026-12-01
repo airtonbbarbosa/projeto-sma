@@ -1,0 +1,53 @@
+{
+  "data_coleta": "2026-11-30",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N002",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência artificial e o impacto no mercado de trabalho",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto destaca os benefícios das ferramentas de IA para otimizar processos, aumentar a produtividade e auxiliar nas atividades do dia a dia, sem apresentar críticas ao seu uso, indicando postura favorável ao avanço da IA na sociedade.",
+      "evidencia": "André Leite destacou os benefícios das ferramentas para otimizar processos, aumentar a produtividade e auxiliar nas atividades do dia a dia."
+    },
+    {
+      "id": "N003",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial no Judiciário",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto enfatiza que a nova versão do Galileu traz mais agilidade e permite que magistrados dediquem mais tempo à análise dos processos, além de garantir segurança e proteção de dados, indicando apoio ao uso institucional de IA.",
+      "evidencia": "Essa ampliação representa mais agilidade no exame dos autos e a possibilidade de que as magistradas e magistrados disponham de mais tempo para se dedicar à análise dos processos"
+    }
+  ],
+  "classificacoes_rejeitadas": [
+    {
+      "id": "N001",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N004",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    }
+  ],
+  "metricas": {
+    "total_classificavel": 2,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 2,
+      "contrario": 0,
+      "neutro": 0
+    },
+    "percentuais": {
+      "favoravel": 100.0,
+      "contrario": 0.0,
+      "neutro": 0.0
+    }
+  },
+  "sinteses": [
+    "N001: O texto apresenta uma visão equilibrada sobre a adoção da inteligência artificial na sociedade, destacando benefícios como maior precisão e rapidez na saúde, ao mesmo tempo que alerta para riscos de dependência excessiva e enfatiza a necessidade de julgamento humano, regulação e governança.",
+    "N002: A notícia apresenta um discurso favorável à adoção e avanço da Inteligência Artificial na sociedade, ressaltando benefícios como otimização de processos e aumento de produtividade, sem apontar críticas significativas.",
+    "N003: A matéria apresenta um posicionamento predominantemente favorável ao avanço da inteligência artificial na sociedade, destacando os benefícios da nova versão do sistema Galileu, como maior agilidade, segurança da informação e apoio ao trabalho dos magistrados, ainda que ressalte a necessidade de uso responsável e escolha dos juízes.",
+    "N004: O artigo apresenta a IA de forma informativa, destacando tanto seu potencial transformador quanto os dilemas éticos, sem tomar posição favorável ou contrária, configurando um relato neutro."
+  ]
+}

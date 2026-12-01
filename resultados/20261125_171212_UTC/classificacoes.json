@@ -1,0 +1,75 @@
+{
+  "data_coleta": "2026-11-25",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N001",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Seminário Reabrir o Futuro: IA, cultura digital e democracia",
+      "posicionamento": "neutro",
+      "justificativa": "O artigo apenas informa a realização do evento, a agenda e os tópicos que serão debatidos, sem expressar apoio ou oposição ao uso da IA na sociedade.",
+      "evidencia": "O evento “Reabrir o Futuro” acontece nos dias 30 de novembro e 1º de dezembro de 2026 na Reitoria da UFPR"
+    },
+    {
+      "id": "N002",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Riscos e benefícios da IA nas empresas",
+      "posicionamento": "neutro",
+      "justificativa": "O artigo destaca benefícios (agilidade nas auditorias) e riscos (fraudes, deepfakes), enfatizando a necessidade de cautela e supervisão, demonstrando equilíbrio entre os lados.",
+      "evidencia": "“ O que antes a auditoria levava semanas, meses para fazer, hoje a inteligência artificial consegue fazer em poucas horas uma análise completa de todos os lançamentos contábeis da empresa nos últimos dois, três meses, dependendo do que você queira. Então, ela serve tanto para o bem quanto para o mal”"
+    },
+    {
+      "id": "N003",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Uso de IA na comunicação do SUS",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo enfatiza que a parceria permitirá usar IA para melhorar a comunicação em saúde, trazendo benefícios claros e ressaltando responsabilidade e proteção de dados, sem mencionar aspectos negativos.",
+      "evidencia": "O SUS tem uma base de dados enorme, e precisamos transformar essa informação em cuidado. Com essa parceria, vamos usar dados e inteligência artificial para que a mensagem certa chegue à pessoa certa, na hora certa, seja a mulher que precisa fazer o preventivo, a gestante ou quem busca apoio em saúde mental. Tudo isso com responsabilidade e respeitando a Lei Geral de Proteção de Dados Pessoais"
+    },
+    {
+      "id": "N004",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial no ambiente de trabalho",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo enfatiza que a IA reduz o estresse dos profissionais e amplia a criatividade e eficiência, defendendo seu uso como integrante ativo das equipes, o que indica apoio à sua adoção.",
+      "evidencia": "No Hospital Israelita Albert Einstein, em São Paulo, uma ferramenta já transcreve as conversas durante as avaliações clínicas. E os médicos podem, enfim, tirar os olhos da tela por mais tempo. O resultado? Menos estresse para a equipe hospitalar e maior sensação de acolhimento entre quem é atendido."
+    },
+    {
+      "id": "N006",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Vibe coding e desenvolvimento de aplicativos com IA",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo enfatiza que o avanço da IA torna a criação de aplicativos mais acessível e útil para empreendedores, destacando benefícios como redução de barreiras técnicas, embora mencione a necessidade de cuidados de segurança, o que indica um tom geral favorável ao uso da IA.",
+      "evidencia": "Com o avanço da inteligência artificial (IA), essa possibilidade está cada vez mais acessível por meio de uma técnica conhecida como vibe coding."
+    }
+  ],
+  "classificacoes_rejeitadas": [
+    {
+      "id": "N005",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    }
+  ],
+  "metricas": {
+    "total_classificavel": 5,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 3,
+      "contrario": 0,
+      "neutro": 2
+    },
+    "percentuais": {
+      "favoravel": 60.0,
+      "contrario": 0.0,
+      "neutro": 40.0
+    }
+  },
+  "sinteses": [
+    "N001: O texto descreve o seminário “Reabrir o Futuro”, apresentando temas e debates sobre inteligência artificial sem adotar postura explícita, limitando‑se a relatar a programação e os participantes.",
+    "N002: O texto apresenta tanto os benefícios da IA, como a aceleração de auditorias, quanto os riscos de fraudes e deepfakes, ressaltando a necessidade de controle e supervisão, configurando uma postura neutra em relação à adoção e avanço da Inteligência Artificial na sociedade.",
+    "N003: O texto apresenta a adoção e o avanço da inteligência artificial na sociedade de forma favorável, destacando benefícios na comunicação do SUS, personalização de mensagens de saúde e respeito à privacidade, sem apontar riscos ou críticas.",
+    "N004: O texto destaca os benefícios da IA ao reduzir o estresse dos profissionais, permitir foco em tarefas estratégicas e propõe que a IA seja tratada como participante ativa nas equipes, embora ressalte a necessidade de supervisão humana. Assim, demonstra apoio à adoção e avanço da IA na sociedade.",
+    "N005: O artigo discute a crescente adoção de IA para coleta de dados pessoais, destacando benefícios e, sobretudo, alertando para riscos de privacidade, necessidade de alternativas de acesso e falta de padrões de segurança, concluindo que o avanço da IA é potencial, mas depende de regulamentação e proteção robusta.",
+    "N006: O texto apresenta a IA como facilitadora da criação de aplicativos sem código, destacando o “vibe coding” como ferramenta que amplia o acesso de pequenos empreendedores à tecnologia, ressaltando benefícios e alertando para a necessidade de revisão de segurança, configurando um posicionamento predominantemente favorável ao avanço da IA na sociedade."
+  ]
+}

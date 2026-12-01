@@ -1,0 +1,23 @@
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Dados locais, memória e traces do CrewAI
+.crewai/
+*.db
+*.sqlite3
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações de editores e sistema
+.vscode/
+.idea/
+.DS_Store

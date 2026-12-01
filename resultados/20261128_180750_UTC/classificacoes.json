@@ -1,0 +1,71 @@
+{
+  "data_coleta": "2026-11-28",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N001",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Bacharelado presencial em Inteligência Artificial na UNG",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto enfatiza que a iniciativa responde à crescente demanda do mercado por profissionais qualificados e inclui ética, segurança e uso responsável, evidenciando apoio ao desenvolvimento e adoção da IA.",
+      "evidencia": "Segundo o reitor da UNG, Yuri Neiman, a iniciativa acompanha as transformações tecnológicas e a crescente demanda do mercado por profissionais qualificados na área."
+    },
+    {
+      "id": "N002",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial no agronegócio",
+      "posicionamento": "neutro",
+      "justificativa": "O autor destaca tanto as vantagens da IA (análises sofisticadas, rapidez) quanto os riscos de falsa onisciência e substituição do julgamento humano, indicando uma postura equilibrada.",
+      "evidencia": "Longe de adotar uma postura de aversão tecnológica, aproximei-me da Inteligência Artificial com entusiasmo genuíno. Aos 68 anos, dedico horas regulares ao estudo, à testagem de prompts operacionais e à compreensão de como esses modelos computacionais podem qualificar as rotinas de planejamento produtivo e controle tributário de nossas empresas. Contudo, quanto mais experimento os recursos da tecnologia, mais evidente se torna a urgência da prudência gerencial."
+    },
+    {
+      "id": "N004",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Energia nuclear como suporte ao avanço da IA",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo argumenta que a energia nuclear pode contribuir para a segurança do abastecimento elétrico diante do avanço da IA, indicando apoio ao desenvolvimento e à adoção da inteligência artificial na sociedade.",
+      "evidencia": "A expansão da geração de energia nuclear pode contribuir para a segurança do abastecimento elétrico brasileiro diante do avanço da inteligência artificial (IA), da digitalização da economia e da instalação de data centers, sem comprometer os objetivos de redução das emissões de gases de efeito estufa."
+    },
+    {
+      "id": "N005",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Aplicações da IA no trabalho",
+      "posicionamento": "neutro",
+      "justificativa": "O texto destaca benefícios da IA para produtividade, mas também alerta sobre possíveis erros e necessidade de revisão humana, indicando equilíbrio entre apoio e cautela.",
+      "evidencia": "Ferramentas de inteligência artificial podem auxiliar nessas tarefas, oferecendo recursos para interpretar informações, estruturar conteúdos e apoiar diferentes etapas do trabalho."
+    }
+  ],
+  "classificacoes_rejeitadas": [
+    {
+      "id": "N003",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N006",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    }
+  ],
+  "metricas": {
+    "total_classificavel": 4,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 2,
+      "contrario": 0,
+      "neutro": 2
+    },
+    "percentuais": {
+      "favoravel": 50.0,
+      "contrario": 0.0,
+      "neutro": 50.0
+    }
+  },
+  "sinteses": [
+    "N001: A notícia apresenta a criação de um bacharelado presencial em Inteligência Artificial na UNG, destacando a demanda de mercado, a formação de profissionais e a inclusão de ética, indicando um posicionamento favorável ao avanço da IA na sociedade.",
+    "N002: O texto reconhece os benefícios da IA no agronegócio, mas enfatiza a necessidade de prudência e a limitação da tecnologia frente a variáveis intangíveis, apresentando uma visão equilibrada que não se posiciona claramente a favor ou contra a adoção da IA na sociedade.",
+    "N003: O texto apresenta um posicionamento favorável ao uso da inteligência artificial, destacando que o assistente virtual LEX facilita o acesso da população às informações legislativas e representa um avanço significativo na forma como a sociedade acompanha o trabalho do Legislativo.",
+    "N004: O texto destaca que a expansão da energia nuclear pode garantir o fornecimento contínuo de eletricidade necessário ao avanço da inteligência artificial, da digitalização e dos data centers, apresentando a energia nuclear como solução favorável ao desenvolvimento da IA no Brasil.",
+    "N005: O artigo apresenta tanto benefícios quanto riscos da adoção de IA, resultando em um posicionamento neutro em relação ao avanço da IA na sociedade.",
+    "N006: O artigo apresenta o MCP como tecnologia que favorece a adoção e o avanço da inteligência artificial, destacando benefícios como automação, interoperabilidade e maior precisão, sem críticas relevantes, configurando postura favorável ao alvo."
+  ]
+}

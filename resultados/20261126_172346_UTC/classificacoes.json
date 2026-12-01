@@ -1,0 +1,63 @@
+{
+  "data_coleta": "2026-11-26",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N003",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "AI Overviews e impacto no SEO",
+      "posicionamento": "favoravel",
+      "justificativa": "O artigo destaca vantagens dos AI Overviews, como respostas resumidas e aumento de exposição, e afirma que a expansão da IA não elimina o SEO, mostrando apoio ao uso da IA.",
+      "evidencia": "Os AI Overviews são resumos gerados por inteligência artificial que aparecem diretamente nos resultados de pesquisa do Google."
+    },
+    {
+      "id": "N006",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial na gestão pública",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto enfatiza benefícios como democratização do acesso, redução de custos e estímulo à reutilização de soluções de IA no setor público, indicando apoio ao avanço da tecnologia na sociedade.",
+      "evidencia": "“A plataforma democratiza o acesso à inteligência artificial ao promover, por exemplo, o reuso de código aberto para cortar custos, entregar componentes modulares prontos para adoção e viabilizar soluções em experimentação com economia de escala — tudo isso somado a buscas em linguagem natural, capacitação em redes colaborativas e suporte à governança e à acessibilidade”"
+    }
+  ],
+  "classificacoes_rejeitadas": [
+    {
+      "id": "N001",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N002",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N004",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N005",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    }
+  ],
+  "metricas": {
+    "total_classificavel": 2,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 2,
+      "contrario": 0,
+      "neutro": 0
+    },
+    "percentuais": {
+      "favoravel": 100.0,
+      "contrario": 0.0,
+      "neutro": 0.0
+    }
+  },
+  "sinteses": [
+    "N001: A notícia apresenta a IA MarIA como iniciativa inclusiva e segura do Coren‑SP, ressaltando benefícios para profissionais de enfermagem e sociedade, indicando apoio ao avanço da inteligência artificial.",
+    "N002: O texto apresenta apenas listagens de links e nomes de secretarias, contendo menção ao termo “inteligência artificial” apenas no título do evento, sem argumentos favoráveis ou contrários, configurando um relato informativo neutro em relação ao alvo.",
+    "N003: O texto apresenta a adoção da inteligência artificial nos resultados de busca como positiva, ressaltando benefícios como respostas rápidas, maior exposição de conteúdos citados e a necessidade de adaptar estratégias, sem considerar a IA como ameaça ao SEO, indicando postura favorável ao avanço da IA na sociedade.",
+    "N004: O texto apresenta a adoção da Inteligência Artificial no serviço público de forma favorável, destacando benefícios operacionais e oferecendo um guia prático, embora inclua recomendações de cautela, o que indica apoio ao avanço da IA na sociedade.",
+    "N005: O texto apresenta a IA como ferramenta que acelera a descoberta de geoglifos, ao mesmo tempo que reconhece suas limitações ao não substituir a verificação de campo nem interpretar significados culturais, configurando um relato equilibrado sobre a adoção da tecnologia.",
+    "N006: A notícia apresenta um posicionamento favorável à adoção e avanço da inteligência artificial na sociedade, ao destacar a criação do Banco Brasileiro de Soluções em IA como iniciativa que democratiza o acesso, reduz custos e promove reutilização de tecnologias no setor público."
+  ]
+}

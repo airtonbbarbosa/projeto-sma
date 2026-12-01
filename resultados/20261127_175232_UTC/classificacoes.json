@@ -1,0 +1,71 @@
+{
+  "data_coleta": "2026-11-27",
+  "termo": "Inteligência Artificial",
+  "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+  "classificacoes_validadas": [
+    {
+      "id": "N003",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Educação Digital e IA nas escolas",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto descreve a realização de uma pesquisa nacional que visa mapear a implementação da IA na educação, evidenciando apoio institucional e foco em avanços, o que demonstra postura favorável ao avanço da IA na sociedade.",
+      "evidencia": "A Undime e a Fundação Telefônica Vivo, em parceria com a Fundação Itaú, estão realizando uma nova edição da pesquisa Educação Digital nos Municípios: panorama da implementação da BNCC Computação e da Inteligência Artificial."
+    },
+    {
+      "id": "N004",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Cursos gratuitos de IA para iniciantes",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto enfatiza benefícios e aplicações práticas da IA, indicando que a oferta de cursos gratuitos promove sua difusão e integração em diferentes setores, o que demonstra apoio ao avanço da IA na sociedade.",
+      "evidencia": "aborda o uso de inteligência artificial na elaboração de currículos, atualização do LinkedIn, pesquisa de oportunidades e preparação para entrevistas de emprego."
+    },
+    {
+      "id": "N005",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "Inteligência Artificial no debate econômico",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto destaca que a IA, ao gerar respostas humorísticas, acrescentou um novo elemento ao debate, indicando benefício da adoção da IA na sociedade.",
+      "evidencia": "Embora as respostas do Grok tenham caráter humorístico e não constituam uma avaliação estatística do histórico de previsões de Cavendish, a ironia da própria inteligência artificial do X acrescentou um novo elemento ao debate sobre as expectativas do mercado financeiro em relação ao Brasil."
+    },
+    {
+      "id": "N006",
+      "alvo": "Adoção e avanço da Inteligência Artificial na sociedade",
+      "tema": "História e impacto da IA",
+      "posicionamento": "favoravel",
+      "justificativa": "O texto destaca oportunidades, aplicações e avanços da IA sem críticas, reforçando benefícios e a necessidade de sua adoção na sociedade.",
+      "evidencia": "O apresentador Dieguinho mostrou quem são os profissionais que atuam nessa área, como eles trabalham e quais oportunidades essa tecnologia oferece."
+    }
+  ],
+  "classificacoes_rejeitadas": [
+    {
+      "id": "N001",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    },
+    {
+      "id": "N002",
+      "motivo": "Evidência não encontrada literalmente no texto original"
+    }
+  ],
+  "metricas": {
+    "total_classificavel": 4,
+    "indeterminado": 0,
+    "contagens": {
+      "favoravel": 4,
+      "contrario": 0,
+      "neutro": 0
+    },
+    "percentuais": {
+      "favoravel": 100.0,
+      "contrario": 0.0,
+      "neutro": 0.0
+    }
+  },
+  "sinteses": [
+    "N001: O texto apresenta a Inteligência Artificial como ferramenta benéfica para a segurança digital e o bem‑estar, reforçando a inclusão digital e a autonomia dos estudantes, indicando postura favorável ao avanço da IA na sociedade.",
+    "N002: O artigo relata que a maioria das startups brasileiras já utiliza inteligência artificial, apresentando a tecnologia como parte integrante da realidade empresarial e destacando seu papel positivo no ecossistema de inovação, o que indica um posicionamento favorável ao avanço da IA na sociedade.",
+    "N003: O artigo apresenta um relato descritivo que enfatiza a pesquisa nacional sobre a implementação da Inteligência Artificial na educação, demonstrando apoio institucional e foco em avanços, configurando postura favorável ao avanço da IA na sociedade.",
+    "N004: A notícia apresenta cursos gratuitos de inteligência artificial que facilitam a adoção e o avanço da IA na sociedade, destacando aplicações práticas em educação, emprego e negócios, evidenciando um posicionamento favorável ao tema.",
+    "N005: O artigo apresenta a IA Grok como elemento que enriquece o debate público ao ironizar previsões econômicas, indicando que sua adoção traz benefícios ao debate social, configurando postura favorável à adoção e avanço da inteligência artificial na sociedade.",
+    "N006: A matéria apresenta a IA de forma positiva, ressaltando seu histórico de avanços e oportunidades, indicando postura favorável ao avanço e adoção da Inteligência Artificial na sociedade."
+  ]
+}
